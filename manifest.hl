@@ -1,0 +1,4 @@
+name = breeze-hyprcursor
+description = Breeze remixed to Hyprcursor format
+version = 0.1.0
+cursors_directory = hyprcursors
